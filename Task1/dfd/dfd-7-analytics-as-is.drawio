@@ -1,0 +1,83 @@
+<mxfile host="drawio">
+  <diagram id="dfd" name="DFD">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1950" pageHeight="1060" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;DFD 7. Отчётность и аналитика (As-Is)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="disk" value="&lt;b&gt;Общий диск, Excel-файлы &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П2]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П3]&lt;/b&gt;&lt;/font&gt;&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#888888;dashed=1;dashPattern=8 4;verticalAlign=bottom;align=left;spacingLeft=8;fontColor=#555555;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="100" width="320" height="740" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="&lt;b&gt;Journal-Doctor-FIO.xlsx&lt;/b&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="40" y="137" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d1-n" value="&lt;b&gt;D1&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d1">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="&lt;b&gt;Patients.xlsx&lt;/b&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="40" y="337" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d2-n" value="&lt;b&gt;D2&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d2">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="&lt;b&gt;RegistryByDate.xlsx&lt;/b&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="40" y="537" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d4-n" value="&lt;b&gt;D4&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d4">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" value="&lt;b&gt;Учёт платежей.xlsx&lt;/b&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="40" y="737" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d7-n" value="&lt;b&gt;D7&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d7">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="p71" value="&lt;b&gt;7.1&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;b&gt;Скопировать данные&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;font style='font-size:10px'&gt;Бизнес-аналитик&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П4]&lt;/b&gt;&lt;/font&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="780" y="310" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="&lt;b&gt;1С:Бухгалтерия предприятия&lt;/b&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="420" y="937" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d6-n" value="&lt;b&gt;D6&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d6">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d9" value="&lt;b&gt;Копии на ПК аналитика (Excel, Jupyter)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П8]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П15]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П16]&lt;/b&gt;&lt;/font&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="337" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d9-n" value="&lt;b&gt;D9&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d9">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="p72" value="&lt;b&gt;7.2&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;b&gt;Построить отчёты P&amp;amp;L, ABC&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;font style='font-size:10px'&gt;Бизнес-аналитик, Jupyter, Python&lt;/font&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="510" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="mgmt" value="&lt;b&gt;Руководство&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="730" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="Копии Excel-файлов: журналы,&lt;br&gt;пациенты, платежи, анализы &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П9]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П15]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.358;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="disk" target="p71">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="Выгрузка отчётов&lt;br&gt;1С в Excel &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П9]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="d6" target="p71">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="965" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" value="Файлы с ПДн" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p71" target="d9">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" value="Данные&lt;br&gt;для отчётов" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="d9" target="p72">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="Отчёты (email*) &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П10]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#C00000&quot;&gt;&lt;b&gt;[П16]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.588;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p72" target="mgmt">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="panel" value="&lt;b style='font-size:13px'&gt;Нотация&lt;/b&gt;&lt;ul style='margin:4px 0 0 0;padding-left:18px'&gt;&lt;li style='margin-bottom:3px'&gt;Прямоугольник: внешняя сущность&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Скруглённый прямоугольник: процесс (номер, название, исполнитель)&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Открытый прямоугольник: хранилище данных&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Стрелка: поток данных, двусторонняя: чтение и запись&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;b style='font-size:13px'&gt;Проблемные зоны&lt;/b&gt;&lt;ul style='margin:4px 0 0 0;padding-left:18px'&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П2]&lt;/b&gt; ПДн и медицинские данные лежат открыто в Excel, JPG и PDF на общем диске&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П3]&lt;/b&gt; Любой сотрудник домена видит все файлы, разграничения доступа нет&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П4]&lt;/b&gt; Нет аудита: кто открыл, изменил, скопировал или удалил данные&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П8]&lt;/b&gt; Нет сроков хранения и процедуры удаления данных&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П9]&lt;/b&gt; Дубли и неучтённые копии данных, нет Data Lineage&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П10]&lt;/b&gt; Передача данных по незащищённым каналам&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П15]&lt;/b&gt; Аналитик работает с сырыми ПДн на своём компьютере&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[П16]&lt;/b&gt; Нет защиты от утечек (DLP)&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;i&gt;* Канал в описании компании не указан, принято допущение&lt;/i&gt;" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#FFFFFF;strokeColor=#9E9E9E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="110" width="430" height="920" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

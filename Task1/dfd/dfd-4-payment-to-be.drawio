@@ -1,0 +1,87 @@
+<mxfile host="drawio">
+  <diagram id="dfd" name="DFD">
+    <mxGraphModel grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1950" pageHeight="880" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;DFD 4. Оплата услуг (To-Be)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=18;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pat" value="&lt;b&gt;Пациент&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="330" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p41" value="&lt;b&gt;4.1&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;b&gt;Определить услуги к оплате&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;font style='font-size:10px'&gt;Кассир, данные из журнала записи&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М2]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М10]&lt;/b&gt;&lt;/font&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="420" y="110" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p42" value="&lt;b&gt;4.2&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;b&gt;Принять оплату на ККМ&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;font style='font-size:10px'&gt;Кассир, ККМ&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М5]&lt;/b&gt;&lt;/font&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#FFF2CC;strokeColor=#D6B656;fontSize=11;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="780" y="310" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d6" value="&lt;b&gt;1С:Бухгалтерия (клиент-серверная, Postgres Pro)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5B3A8E&quot;&gt;&lt;i&gt;fin.payment, hr.employee&lt;/i&gt;&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М3]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М7]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М13]&lt;/b&gt;&lt;/font&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="337" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d6-n" value="&lt;b&gt;D6&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d6">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ofd" value="&lt;b&gt;ОФД и ФНС&lt;/b&gt;&lt;br&gt;&lt;font style='font-size:10px'&gt;оператор фискальных данных&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=12;shadow=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="530" width="170" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p43" value="&lt;b&gt;4.3&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;b&gt;Внести оплату в Excel&lt;/b&gt;&lt;hr style='margin:3px 0;border:none;border-top:1px solid #B7A15A'&gt;&lt;font style='font-size:10px'&gt;Исключается: оплата учитывается только в 1С&lt;/font&gt;&lt;br&gt;&lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М10]&lt;/b&gt;&lt;/font&gt;" style="rounded=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#F2F2F2;strokeColor=#999999;dashed=1;fontColor=#808080;fontSize=11;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="420" y="510" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="d7" value="&lt;b&gt;Учёт платежей.xlsx: выводится из работы, данные удаляются&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М9]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М10]&lt;/b&gt;&lt;/font&gt;" style="shape=partialRectangle;right=0;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#666666;fontSize=11;align=left;spacingLeft=52;dashed=1;fontColor=#808080;fillColor=#FAFAFA;" vertex="1" parent="1">
+          <mxGeometry x="420" y="737" width="280" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="d7-n" value="&lt;b&gt;D7&lt;/b&gt;" style="shape=partialRectangle;top=0;bottom=0;left=0;right=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;fontSize=12;" vertex="1" parent="d7">
+          <mxGeometry x="0" y="0" width="44" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="f1" value="Номер договора или&lt;br&gt;ID пациента &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М8]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="pat" target="p41">
+          <mxGeometry x="0.35" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="125" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f2" value="Услуги, сумма &lt;font color=&quot;#5B3A8E&quot;&gt;&lt;i&gt;fin.payment&lt;/i&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p41" target="p42">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f3" value="Оплата наличными или картой,&lt;br&gt;контакт для чека по желанию&lt;br&gt;&lt;font color=&quot;#5B3A8E&quot;&gt;&lt;i&gt;fin.payment, pii.contact&lt;/i&gt;&lt;/font&gt;" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.2857142857142857;exitDx=0;exitDy=0;entryX=0;entryY=0.36363636363636365;entryDx=0;entryDy=0;" edge="1" parent="1" source="pat" target="p42">
+          <mxGeometry x="-0.35" relative="1" as="geometry">
+            <mxPoint x="0" y="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f4" value="Чек: обобщённое&lt;br&gt;наименование услуги &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М5]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=none;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.6818181818181818;exitDx=0;exitDy=0;entryX=1;entryY=0.7857142857142857;entryDx=0;entryDy=0;" edge="1" parent="1" source="p42" target="pat">
+          <mxGeometry x="-0.35" relative="1" as="geometry">
+            <mxPoint x="0" y="18" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f5" value="Оплата: ID пациента,&lt;br&gt;сумма, номер чека&lt;br&gt;(TLS) &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М4]&lt;/b&gt;&lt;/font&gt; &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М8]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p42" target="d6">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" value="Фискальные данные&lt;br&gt;с обобщёнными услугами &lt;font color=&quot;#1F7A50&quot;&gt;&lt;b&gt;[М5]&lt;/b&gt;&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p42" target="ofd">
+          <mxGeometry x="0.3" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f7" value="Не используется" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;dashed=1;strokeColor=#999999;fontColor=#808080;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="p42" target="p43">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f8" value="Не используется" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=blockThin;endFill=1;endSize=10;strokeColor=#4D4D4D;fontSize=10;labelBackgroundColor=#FFFFFF;dashed=1;strokeColor=#999999;fontColor=#808080;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.357;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="p43" target="d7">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="panel" value="&lt;b style='font-size:13px'&gt;Нотация&lt;/b&gt;&lt;ul style='margin:4px 0 0 0;padding-left:18px'&gt;&lt;li style='margin-bottom:3px'&gt;Прямоугольник: внешняя сущность&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Скруглённый прямоугольник: процесс (номер, название, исполнитель)&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Открытый прямоугольник: хранилище данных&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Стрелка: поток данных, двусторонняя: чтение и запись&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;Пунктир: элемент исключается&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;b style='font-size:13px'&gt;Меры защиты&lt;/b&gt;&lt;ul style='margin:4px 0 0 0;padding-left:18px'&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М2]&lt;/b&gt; RBAC и ABAC, минимальные привилегии&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М3]&lt;/b&gt; Шифрование при хранении&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М4]&lt;/b&gt; Шифрование при передаче (TLS 1.3, mTLS, ГОСТ VPN)&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М5]&lt;/b&gt; Маскирование (обфускация) в интерфейсах, чеках и логах&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М7]&lt;/b&gt; Аудит доступа, SIEM и оповещения&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М8]&lt;/b&gt; Минимизация данных, ID вместо ФИО&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М9]&lt;/b&gt; Учёт согласий, сроки хранения, удаление&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М10]&lt;/b&gt; Единый источник данных и Data Lineage&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;b&gt;[М13]&lt;/b&gt; 1С в клиент-серверном режиме на Postgres Pro&lt;/li&gt;&lt;/ul&gt;&lt;br&gt;&lt;b style='font-size:13px'&gt;Теги данных&lt;/b&gt;&lt;ul style='margin:4px 0 0 0;padding-left:18px'&gt;&lt;li style='margin-bottom:3px'&gt;&lt;i&gt;pii.contact&lt;/i&gt;: телефон, email, адрес (Confidential)&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;i&gt;fin.payment&lt;/i&gt;: платежи пациентов (Confidential)&lt;/li&gt;&lt;li style='margin-bottom:3px'&gt;&lt;i&gt;hr.employee&lt;/i&gt;: кадровые данные и зарплата (Restricted)&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fillColor=#FFFFFF;strokeColor=#9E9E9E;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1480" y="110" width="430" height="740" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
